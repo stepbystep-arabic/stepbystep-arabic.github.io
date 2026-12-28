@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Шаг за шагом — читать онлайн</title>
+<meta name="claude:search" content="Сайт книг Рехаб Хаттаб по египетскому разговорному арабскому для русскоговорящих: учебник «Шаг за шагом» и разговорник «Египетский в кармане». У каждой книги бесплатный фрагмент и полная версия по отдельному паролю покупателя. Кремовый фон, тёмно-синие, бордовые и золотые акценты, отзывы учеников и онлайн-читалка.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--cream:#FCFAF5;--paper:#F5EEDF;--navy:#183F70;--gold:#C3A15D;--bur:#7A1F2B;--ink:#1F2733;--mut:#5C6470}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;color:var(--ink);font:17px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;
+background:var(--cream) radial-gradient(circle at 15% 10%,#f3e8d2 0,transparent 40%),radial-gradient(circle at 85% 60%,#f1e6cf 0,transparent 45%);border-top:4px solid var(--gold)}
+button,input{font:inherit}
+h2{font-size:clamp(26px,5vw,36px);line-height:1.15;color:var(--navy);margin:0 0 6px;text-align:center;font-weight:800}
+.sub{text-align:center;color:var(--mut);margin:0 0 26px}
+section{padding:46px 16px}
+.wrap{max-width:1040px;margin:auto}
+.btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:54px;padding:0 20px;border-radius:12px;border:0;font-weight:700;font-size:17px;cursor:pointer;text-decoration:none;transition:transform .15s,filter .15s}
+.btn:active{transform:scale(.97);filter:brightness(.92)}
+.btn:focus-visible,input:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.navy{background:var(--navy);color:#fff}.bur{background:var(--bur);color:#fff}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+.view{display:none}.view.on{display:block}
+@media print{body>*{display:none!important}body::before{content:'Печать книги недоступна. Читайте онлайн на сайте.';display:block;font:20px sans-serif;padding:40px;text-align:center}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+.shelf{max-width:1040px;margin:auto;padding:12px 12px 0;display:flex;gap:10px}
+.shelf a{flex:1;display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:12px;border:1.5px solid #c3a15d66;text-decoration:none;color:var(--navy);font-weight:700;font-size:14px;line-height:1.25;background:#fffdf8}
+.shelf img{width:34px;height:48px;object-fit:cover;border-radius:3px;box-shadow:0 2px 6px #0002;pointer-events:none;flex:none}
+.shelf a.cur{border-color:var(--navy);background:var(--navy);color:#fff}
+</style>
+<nav class="shelf" aria-label="Книги">
+ <a href="#shag" data-b="shag"><img src="s/001.jpg" alt="" draggable="false">Шаг за шагом<br>учебник</a>
+ <a href="#karman" data-b="karman"><img src="k/cover.jpg" alt="" draggable="false">Египетский в кармане<br>разговорник</a>
+</nav>
+
+<style>
+.hero{padding:28px 16px 40px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center;grid-template-areas:"t c" "d c" "b c"}
+.hero h1{grid-area:t;font-size:clamp(38px,8vw,62px);line-height:1.02;margin:0;color:var(--navy);font-weight:800;animation:up .8s both}
+.hero h1 span{display:block;font-size:.34em;color:var(--gold);letter-spacing:.02em;margin-top:10px;font-weight:700}
+.cover{grid-area:c;justify-self:center;width:min(360px,100%);animation:zoom 1.1s both}
+.cover img{width:100%;display:block;border-radius:6px;box-shadow:0 22px 50px #183f7040,0 4px 10px #0002;pointer-events:none}
+.desc{grid-area:d;animation:up .8s .15s both}
+.desc p{margin:0 0 10px;font-size:19px;font-weight:600}
+.desc .free{color:var(--bur);font-weight:700;font-size:17px;margin:0}
+.acts{grid-area:b;display:grid;gap:12px;max-width:440px;animation:up .8s .3s both}
+.pwlink{background:none;border:0;color:var(--navy);text-decoration:underline;font-weight:600;cursor:pointer;min-height:44px}
+@keyframes up{from{opacity:0;transform:translateY(24px)}}
+@keyframes zoom{from{opacity:0;transform:scale(.94)}}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr);grid-template-areas:"t" "c" "d" "b";gap:22px;text-align:center}.cover{width:min(300px,82%)}.acts{max-width:none}}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:22px 18px}
+.feat div{text-align:center;padding:8px 6px}
+.feat svg{width:46px;height:46px;stroke:var(--gold);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;margin-bottom:8px}
+.feat .in svg{animation:pop .8s .2s both}
+@keyframes pop{from{transform:scale(.7);opacity:0}}
+.feat h3{margin:0 0 4px;font-size:17px;line-height:1.3;color:var(--navy);font-weight:700}
+.feat p{margin:0;font-size:15px;color:var(--mut);line-height:1.5}
+.line{width:60px;height:2px;background:var(--gold);margin:0 auto 14px}
+.revs{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 14px;justify-content:safe center}
+.rc{flex:0 0 min(330px,84%);scroll-snap-align:center;background:#fff;border-radius:16px;box-shadow:0 6px 22px #183f701c;padding:6px;align-self:flex-start}
+.rc .im{max-height:440px;overflow:hidden;position:relative;border-radius:12px}
+.rc.open .im{max-height:none}
+.rc img{width:100%;display:block;pointer-events:none}
+.rc .im::after{content:"";position:absolute;left:0;right:0;bottom:0;height:70px;background:linear-gradient(transparent,#fff)}
+.rc.open .im::after,.rc.short .im::after{display:none}
+.rc button{width:100%;min-height:44px;background:none;border:0;color:var(--navy);font-weight:700;cursor:pointer}
+.tg{max-width:420px;margin:18px auto 0}
+.tgb{background:#fff;color:var(--navy);border:2px solid var(--gold)}
+.bar{position:sticky;top:0;z-index:5;background:#fffdf8f2;backdrop-filter:blur(6px);border-bottom:2px solid var(--gold)}
+.bar div{max-width:900px;margin:auto;padding:8px 12px;display:flex;gap:10px;align-items:center;justify-content:space-between}
+.bar b{color:var(--navy);font-size:15px;white-space:nowrap}
+.bar form{display:flex;gap:6px;align-items:center}
+.bar input{width:74px;height:42px;font-size:16px;border:1.5px solid var(--gold);border-radius:10px;padding:0 8px;background:#fff;text-align:center}
+.bar button{height:42px;border:0;border-radius:10px;background:var(--navy);color:#fff;font-weight:700;padding:0 14px;cursor:pointer;font-size:15px}
+main{max-width:900px;margin:auto;padding:16px 10px 30px}
+.pg{position:relative;margin:0 auto 6px;background:#fff;box-shadow:0 4px 18px #183f7022;border-radius:3px;overflow:hidden;cursor:zoom-in}
+.pg img{display:block;width:100%;height:100%;pointer-events:none}
+.wm{position:absolute;inset:0;pointer-events:none;background-repeat:repeat}
+.num{text-align:center;font-size:13px;color:var(--mut);margin:0 0 18px}
+.lock{background:var(--cream);border:1.5px solid var(--gold);border-radius:18px;padding:30px 20px;text-align:center;margin:6px auto 40px;max-width:560px;box-shadow:0 10px 30px #183f7014}
+.lock h3{margin:0;font-size:28px;line-height:1.15;color:var(--navy);font-weight:800}
+.lock .n{margin:6px 0 18px;color:var(--mut)}
+.lock h4{margin:0 0 4px;color:var(--bur);font-size:17px}
+.lock p{margin:0 0 16px;font-size:16px}
+.lock input{height:54px;font-size:17px;border:1.5px solid var(--gold);border-radius:12px;padding:0 14px;width:100%;background:#fff;margin-bottom:10px;text-align:center}
+.err{color:#b3261e;font-weight:700;min-height:1.5em;margin:8px 0;font-size:15px}
+.lock .buy{color:var(--bur);font-weight:700}
+</style>
+
+<div class="view" id="v-shag">
+<header class="hero">
+ <div class="wrap">
+  <h1>Шаг за шагом<span>Арабский язык · египетский диалект</span></h1>
+  <div class="cover"><img src="s/001.jpg" alt="Обложка книги «Шаг за шагом»" draggable="false"></div>
+  <div class="desc">
+   <p>Египетский арабский — шаг за шагом, от нуля до уверенного общения.</p>
+   <p class="free">25 страниц бесплатно — попробуйте перед покупкой!</p>
+  </div>
+  <div class="acts">
+   <a class="btn navy" href="#" data-go="read">Читать бесплатный фрагмент</a>
+   <a class="btn bur wa" href="#" target="_blank" rel="noopener">Купить книгу</a>
+   <button class="pwlink" data-go="pw">У меня уже есть код доступа</button>
+  </div>
+ </div>
+</header>
+<section>
+ <div class="wrap">
+  <div class="line"></div>
+  <h2 class="rv">Что вы найдёте в книге?</h2>
+  <p class="sub rv">338 страниц — всё для изучения египетского диалекта с нуля</p>
+  <div class="feat" data-feat></div>
+ </div>
+</section>
+<section style="background:var(--paper)">
+ <div class="wrap">
+  <h2 class="rv">Что говорят наши ученики?</h2>
+  <p class="sub rv">Настоящие отзывы из нашего Telegram-канала</p>
+  <div class="revs" id="revs"></div>
+  <div class="tg"><a class="btn tgb" href="https://t.me/otzyvy_shag_za_shagom" target="_blank" rel="noopener">Больше отзывов в Telegram</a></div>
+ </div>
+</section>
+<section data-read style="padding-bottom:0">
+ <h2 class="rv">Бесплатный фрагмент книги</h2>
+ <p class="sub rv" style="margin-bottom:14px">Первые 25 страниц доступны бесплатно. Нажмите на страницу, чтобы увеличить.</p>
+</section>
+<nav class="bar"><div><b data-cur></b><form data-jump><input type="number" min="1" inputmode="numeric" placeholder="№" aria-label="Номер страницы"><button>Перейти</button></form></div></nav>
+<main data-book></main>
+</div>
+
+<div class="view" id="v-karman">
+<header class="hero">
+ <div class="wrap">
+  <h1>Египетский в кармане<span>Разговорник-самоучитель</span></h1>
+  <div class="cover"><img src="k/cover.jpg" alt="Обложка книги «Египетский в кармане»" draggable="false"></div>
+  <div class="desc">
+   <p>Говорите по-египетски с первого дня! 10 тем — от аэропорта до жизни в Египте.</p>
+   <p class="free">17 страниц бесплатно — попробуйте перед покупкой!</p>
+  </div>
+  <div class="acts">
+   <a class="btn navy" href="#" data-go="read">Читать бесплатный фрагмент</a>
+   <a class="btn bur wa" href="#" target="_blank" rel="noopener">Купить книгу</a>
+   <button class="pwlink" data-go="pw">У меня уже есть код доступа</button>
+  </div>
+ </div>
+</header>
+<section>
+ <div class="wrap">
+  <div class="line"></div>
+  <h2 class="rv">Что вы найдёте в книге?</h2>
+  <p class="sub rv">152 страницы — готовые фразы для путешествия и жизни в Египте</p>
+  <div class="feat" data-feat></div>
+  <div class="tg"><a class="btn tgb" href="https://t.me/otzyvy_shag_za_shagom" target="_blank" rel="noopener">Отзывы учеников в Telegram</a></div>
+ </div>
+</section>
+<section data-read style="padding-bottom:0">
+ <h2 class="rv">Бесплатный фрагмент книги</h2>
+ <p class="sub rv" style="margin-bottom:14px">Первые 17 страниц — вводная часть и весь первый урок. Нажмите на страницу, чтобы увеличить.</p>
+</section>
+<nav class="bar"><div><b data-cur></b><form data-jump><input type="number" min="1" inputmode="numeric" placeholder="№" aria-label="Номер страницы"><button>Перейти</button></form></div></nav>
+<main data-book></main>
+</div>
+
+<style>
+footer{background:var(--navy);color:#e9e2d2;text-align:center;padding:34px 16px;font-size:16px;border-bottom:4px solid var(--gold)}
+footer strong{display:block;color:#fff;font-size:20px;margin-bottom:12px}
+footer .c{display:grid;gap:10px;max-width:420px;margin:0 auto 16px}
+footer .c a{display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:12px;background:#ffffff14;color:#fff;font-weight:700;text-decoration:none;border:1px solid #c3a15d66}
+footer small{color:#b9c2d0}
+</style>
+<footer>
+ <strong>Автор — Рехаб Хаттаб</strong>
+ <div class="c">
+  <a id="fwa" href="https://wa.me/201097869476" target="_blank" rel="noopener">WhatsApp: +20 109 786 9476</a>
+  <a href="https://t.me/Rehab_AY" target="_blank" rel="noopener">Telegram: @Rehab_AY</a>
+  <a href="https://t.me/otzyvy_shag_za_shagom" target="_blank" rel="noopener">Отзывы учеников в Telegram</a>
+ </div>
+ <small>© Рехаб Хаттаб. Копирование и распространение страниц запрещено.</small>
+</footer>
+
+<style>
+.zoom{position:fixed;inset:0;z-index:20;background:#101826f2;display:none;flex-direction:column}
+.zoom.on{display:flex}
+.zt{display:flex;justify-content:space-between;align-items:center;padding:8px 10px;color:#fff;gap:8px}
+.zt div{display:flex;gap:8px}
+.zt button{min-width:48px;height:48px;border-radius:12px;border:1px solid #c3a15d88;background:#ffffff14;color:#fff;font-size:22px;font-weight:700;cursor:pointer}
+.zs{flex:1;overflow:auto;-webkit-overflow-scrolling:touch}
+.zs img{display:block;margin:0 auto;width:100%;pointer-events:none}
+.warn{position:fixed;inset:0;z-index:30;background:#101826cc;display:none;align-items:center;justify-content:center;padding:18px}
+.warn.on{display:flex}
+.warn div{background:var(--cream);border:1.5px solid var(--gold);border-radius:18px;padding:26px 20px;max-width:440px;text-align:center}
+.warn h3{margin:0 0 10px;color:var(--bur);font-size:22px;line-height:1.2}
+.warn p{margin:0 0 18px;font-size:16px}
+</style>
+<div class="zoom" id="zoom" role="dialog" aria-label="Увеличенная страница">
+ <div class="zt"><span id="zn"></span><div><button id="zm" aria-label="Уменьшить">−</button><button id="zp" aria-label="Увеличить">+</button><button id="zx" aria-label="Закрыть">✕</button></div></div>
+ <div class="zs" id="zs"><div id="zw" style="position:relative;margin:0 auto"><img id="zi" alt="" draggable="false" style="width:100%"><i class="wm" id="zwm"></i></div></div>
+</div>
+<div class="warn" id="warn" role="dialog" aria-label="Предупреждение"><div>
+ <h3>Ваша личная копия №<span id="wnum"></span></h3>
+ <p>Код доступа выдан лично вам, и номер вашей копии отображается на каждой странице. Книга защищена авторским правом: копирование, скриншоты и передача страниц или кода другим запрещены. Источник любой копии можно установить.</p>
+ <button class="btn navy" id="wok">Понятно</button>
+</div></div>
+
+<script src="kx.js"></script>
+<script>
+{
+const wa=t=>'https://wa.me/201097869476?text='+encodeURIComponent(`Здравствуйте! Хочу купить книгу «${t}».`);
+const ic={
+book:'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/><path d="M8 7h7M8 11h7"/>',
+dict:'<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/>',
+gram:'<path d="M4 19 10 5l6 14"/><path d="M6.5 14h7"/><path d="M17 9h4M19 7v4"/>',
+sound:'<path d="M4 10v4h4l5 4V6L8 10z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/>',
+pen:'<path d="M15 4l5 5L9 20H4v-5z"/><path d="M13 6l5 5"/>',
+map:'<path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/>',
+chat:'<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/>',
+head:'<path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/>'};
+const B={
+shag:{title:'Шаг за шагом',total:338,sample:25,s:'s',key:'shagcode',ar:'993/1404',
+ feat:[['book','Всё необходимое в одной книге','Чтение и письмо, грамматика, словари и диалоги — в одном учебнике.'],['dict','Подробные тематические словари','Слова по темам с переводом и произношением.'],['gram','Грамматика египетского разговорного','Правила простым языком с понятными примерами.'],['sound','Произношение русскими буквами','Можно начать, даже не умея читать по-арабски.'],['pen','Чтение и письмо на арабском','Отдельный раздел: буквы и их написание шаг за шагом.']]},
+karman:{title:'Египетский в кармане',total:152,sample:17,s:'k/s',key:'karmancode',ar:'993/1409',pre:'k/',
+ feat:[['map','10 тем','От аэропорта и транспорта до рынка, здоровья и жизни в Египте.'],['chat','Готовые фразы и живые диалоги','Реальные ситуации вместе с героем книги Максом.'],['sound','Транскрипция русскими буквами','Можно говорить сразу, даже не зная арабских букв.'],['head','С аудио','QR-коды внутри книги — фразы и диалоги в исполнении носителей языка.'],['dict','Словарь каждого урока','Нужные слова по темам с произношением.']]}};
+const pad=n=>String(n).padStart(3,'0');
+const R=[['irina','Ирина'],['pk','Р К',1],['katerina','Katerina']];
+document.getElementById('revs').innerHTML=R.map(r=>`<div class="rc rv${r[2]?' short':''}"><div class="im"><img src="r_${r[0]}.jpg" alt="Отзыв: ${r[1]}" draggable="false"></div>${r[2]?'':'<button>Читать полностью</button>'}</div>`).join('');
+document.getElementById('revs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const c=b.parentNode;c.classList.toggle('open');b.textContent=c.classList.contains('open')?'Свернуть':'Читать полностью'});
+
+const te=new TextEncoder();
+async function pb(c,s,bits){const k=await crypto.subtle.importKey('raw',te.encode(c),'PBKDF2',false,['deriveBits']);return crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:te.encode(s),iterations:150000},k,bits)}
+const hx=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');
+const ub=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+async function unlock(id,code){const idx=hx(await pb(code,'idx:'+id,96));const r=KX[id].find(x=>x[1]===idx);if(!r)return null;
+ const key=await crypto.subtle.importKey('raw',await pb(code,'key:'+id,256),'AES-GCM',false,['decrypt']);
+ const d=await crypto.subtle.decrypt({name:'AES-GCM',iv:ub(r[2])},key,ub(r[3]));const o=JSON.parse(new TextDecoder().decode(d));
+ return {n:r[0],dir:o.d,f:o.f,c:o.c,ck:await crypto.subtle.importKey('raw',ub(o.k),'AES-GCM',false,['decrypt'])}}
+const CHK={};
+function chunk(b,i){const k=b.dir+i;if(!CHK[k])CHK[k]=fetch(`${b.pre||'b/'}${b.dir}/${String(i).padStart(2,'0')}.jpg`).then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).catch(e=>{delete CHK[k];throw e});return CHK[k]}
+async function getPage(b,n){const j=n-b.f,buf=await chunk(b,Math.floor(j/b.c)),v=new DataView(buf),m=j%b.c;let off=4+4*v.getUint32(0,true);
+ for(let i=0;i<m;i++)off+=v.getUint32(4+4*i,true);const len=v.getUint32(4+4*m,true),u=new Uint8Array(buf,off,len);
+ const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:u.slice(0,12)},b.ck,u.slice(12));return createImageBitmap(new Blob([pt],{type:'image/jpeg'}))}
+function drawWM(c,w,h,num){const t='Личная копия №'+num;c.save();c.fillStyle='rgba(122,31,43,0.2)';c.font=`700 ${Math.round(w/20)}px Arial,sans-serif`;c.textAlign='center';c.textBaseline='middle';
+ const sx=w/1.7,sy=w/3.2;let row=0;for(let y=sy/2;y<h+sy;y+=sy,row++)for(let x=(row%2?sx/2:0);x<w+sx;x+=sx){c.save();c.translate(x,y);c.rotate(-0.6);c.fillText(t,0,0);c.restore()}c.restore()}
+async function paint(b,cv){if(cv.dataset.done)return;cv.dataset.done=1;try{const bm=await getPage(b,+cv.dataset.p);cv.width=bm.width;cv.height=bm.height;const c=cv.getContext('2d');c.drawImage(bm,0,0);drawWM(c,bm.width,bm.height,b.num);if(bm.close)bm.close()}catch(e){delete cv.dataset.done}}
+const wmBg=n=>{const t='Личная копия №'+n;const svg=`<svg xmlns='http://www.w3.org/2000/svg' width='260' height='200'><text x='130' y='100' text-anchor='middle' transform='rotate(-35 130 100)' font-family='Arial' font-weight='700' font-size='17' fill='rgba(122,31,43,0.22)'>${t}</text></svg>`;return `url("data:image/svg+xml,${encodeURIComponent(svg)}")`};
+const Z=document.getElementById('zoom'),zi=document.getElementById('zi'),zs=document.getElementById('zs');let zw=100;
+const setZ=w=>{zw=Math.min(300,Math.max(100,w));document.getElementById('zw').style.width=zw+'%'};
+let ro,io;
+function watch(){if(!('IntersectionObserver' in window)){document.querySelectorAll('.rv').forEach(x=>x.classList.add('in'));return}
+ if(!ro)ro=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}},{threshold:.12});
+ document.querySelectorAll('.rv:not(.in)').forEach(x=>ro.observe(x))}
+
+for(const id in B){
+ const b=B[id],v=document.getElementById('v-'+id),book=v.querySelector('[data-book]'),cur=v.querySelector('[data-cur]');
+ b.dir=null;b.rest=b.total-b.sample;
+ v.querySelector('[data-feat]').innerHTML=b.feat.map(f=>`<div class="rv"><svg viewBox="0 0 24 24" aria-hidden="true">${ic[f[0]]}</svg><h3>${f[1]}</h3><p>${f[2]}</p></div>`).join('');
+ v.querySelectorAll('a.wa').forEach(a=>a.href=wa(b.title));
+ v.querySelector('[data-jump] input').max=b.total;
+ const src=n=>n<=b.sample?`${b.s}/${pad(n)}.jpg`:`${b.pre||'b/'}${b.dir}/${pad(n)}.jpg`;
+ const page=n=>`<div class="pg" id="${id}${n}" data-n="${n}" style="aspect-ratio:${b.ar}">${n>b.sample?`<canvas data-p="${n}" style="width:100%;height:100%;display:block;background:#fff"></canvas>`:`<img src="${src(n)}" alt="Страница ${n}" loading="lazy" draggable="false">`}${b.num&&n<=b.sample?`<i class="wm" style='background-image:${wmBg(b.num)}'></i>`:''}</div><div class="num">${n} / ${b.total}</div>`;
+ const lock=()=>`<section class="lock rv" data-lock><h3>Полная версия книги</h3><div class="n">Ещё ${b.rest} страниц — всего ${b.total}</div>
+<h4>Доступ для покупателей</h4><p>Введите ваш личный код доступа, чтобы открыть полную версию книги.</p>
+<form data-pwf><input type="text" placeholder="Личный код" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Личный код"><button class="btn navy">Открыть книгу</button></form>
+<div class="err" aria-live="polite"></div><a class="buy" href="${wa(b.title)}" target="_blank" rel="noopener">Ещё нет книги? Купить полную версию</a></section>`;
+ b.render=()=>{const last=b.dir?b.total:b.sample;let h='';for(let i=1;i<=last;i++)h+=page(i);
+  book.innerHTML=h+(b.dir?'':lock());cur.textContent=`Стр. 1 из ${b.total}`;
+  const f=book.querySelector('[data-pwf]');if(f)f.addEventListener('submit',e=>{e.preventDefault();tryPw(f.querySelector('input').value,true)});
+  if(b.io)b.io.disconnect();
+  b.io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting)cur.textContent=`Стр. ${e.target.dataset.n} из ${b.total}`},{rootMargin:'-45% 0px -50% 0px'});
+  book.querySelectorAll('.pg').forEach(p=>b.io.observe(p));
+  if(b.lz)b.lz.disconnect();b.lz=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting)paint(b,e.target)},{rootMargin:'1200px 0px'});
+  book.querySelectorAll('canvas[data-p]').forEach(c=>b.lz.observe(c));watch()};
+ const test=async u=>{try{const bm=await getPage({pre:b.pre,dir:u.dir,ck:u.ck,f:u.f,c:u.c},b.sample+1);if(bm.close)bm.close();return true}catch(x){return false}};
+ async function tryPw(p,show){p=(p||'').toUpperCase().replace(/\s+/g,'');const e=book.querySelector('.err');
+  if(!p){if(e&&show)e.textContent='Введите код.';return}
+  if(e&&show)e.textContent='Проверяем…';
+  let u;try{u=await unlock(id,p)}catch(x){if(e)e.textContent='Ваш браузер не поддерживается.';return}
+  if(u&&await test(u)){b.dir=u.dir;b.ck=u.ck;b.f=u.f;b.c=u.c;b.num=u.n;try{localStorage.setItem(b.key,p)}catch(x){}b.render();if(show){document.getElementById('wnum').textContent=u.n;document.getElementById(id+(b.sample+1)).scrollIntoView();document.getElementById('warn').classList.add('on')}}
+  else{try{if(!show)localStorage.removeItem(b.key)}catch(x){}if(e&&show)e.textContent='Неверный код. Проверьте написание или напишите нам в WhatsApp.'}}
+ v.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g){e.preventDefault();
+  if(g.dataset.go==='read')v.querySelector('[data-read]').scrollIntoView({behavior:'smooth'});
+  else{const l=book.querySelector('[data-lock]');if(l){l.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(()=>l.querySelector('input').focus({preventScroll:true}),700)}}return}
+  const p=e.target.closest('.pg');if(!p)return;const cv=p.querySelector('canvas');if(cv&&!cv.dataset.done)return;zi.src=cv?cv.toDataURL('image/jpeg',.85):p.querySelector('img').src;document.getElementById('zwm').style.backgroundImage=b.num&&!cv?wmBg(b.num):'none';document.getElementById('zn').textContent=`Стр. ${p.dataset.n}`;setZ(160);Z.classList.add('on');document.body.style.overflow='hidden';zs.scrollTop=0});
+ v.querySelector('[data-jump]').addEventListener('submit',e=>{e.preventDefault();const n=Math.round(+e.target.querySelector('input').value);if(!n)return;
+  const max=b.dir?b.total:b.sample;if(n>max){book.querySelector('[data-lock]').scrollIntoView({block:'center'});return}
+  document.getElementById(id+Math.max(1,n)).scrollIntoView()});
+ b.render();
+ try{const s=localStorage.getItem(b.key);if(s)tryPw(s,false)}catch(x){}
+}
+
+function route(){const id=location.hash==='#karman'?'karman':'shag';
+ document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x.id==='v-'+id));
+ document.querySelectorAll('.shelf a').forEach(a=>a.classList.toggle('cur',a.dataset.b===id));
+ document.getElementById('fwa').href=wa(B[id].title);watch()}
+window.addEventListener('hashchange',()=>{route();window.scrollTo(0,0)});route();
+
+const close=()=>{Z.classList.remove('on');document.body.style.overflow=''};
+document.getElementById('zx').onclick=close;document.getElementById('zp').onclick=()=>setZ(zw+50);document.getElementById('zm').onclick=()=>setZ(zw-50);
+document.getElementById('wok').onclick=()=>document.getElementById('warn').classList.remove('on');
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close();if((e.ctrlKey||e.metaKey)&&['s','p'].includes(e.key.toLowerCase()))e.preventDefault()});
+['contextmenu','dragstart','copy'].forEach(t=>document.addEventListener(t,e=>{if(!e.target.closest('input'))e.preventDefault()}));
+}
+</script>
+</body>
+</html>
