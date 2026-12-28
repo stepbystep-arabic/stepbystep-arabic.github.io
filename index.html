@@ -281,7 +281,7 @@ for(const id in B){
   if(!p){if(e&&show)e.textContent='Введите код.';return}
   if(e&&show)e.textContent='Проверяем…';
   let u;try{u=await unlock(id,p)}catch(x){if(e)e.textContent='Ваш браузер не поддерживается.';return}
-  if(u&&await test(u)){b.dir=u.dir;b.ck=u.ck;b.f=u.f;b.c=u.c;b.num=u.n;try{localStorage.setItem(b.key,p)}catch(x){}b.render();if(show){document.getElementById('wnum').textContent=u.n;document.getElementById(id+(b.sample+1)).scrollIntoView();document.getElementById('warn').classList.add('on')}}
+  if(u&&await test(u)){b.dir=u.dir;b.ck=u.ck;b.f=u.f;b.c=u.c;b.num=u.n;try{localStorage.setItem(b.key,p)}catch(x){}b.render();if(show){document.getElementById('wnum').textContent=u.n;document.getElementById(id+1).scrollIntoView();document.getElementById('warn').classList.add('on')}}
   else{try{if(!show)localStorage.removeItem(b.key)}catch(x){}if(e&&show)e.textContent='Неверный код. Проверьте написание или напишите нам в WhatsApp.'}}
  v.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g){e.preventDefault();
   if(g.dataset.go==='read')v.querySelector('[data-read]').scrollIntoView({behavior:'smooth'});
